@@ -1,0 +1,11 @@
+# Normalise line endings so Windows and Linux clones agree.
+* text=auto eol=lf
+# cmd.exe misreads labels in LF batch files.
+*.bat text eol=crlf
+
+# Never touch binaries.
+*.png binary
+*.jpg binary
+*.wav binary
+*.task binary
+*.tflite binary

@@ -1,0 +1,21 @@
+# Virtualenv
+.venv/
+venv/
+
+# Model bundles (~40 MB) — fetched by setup_models.py, never committed
+models/
+*.part
+
+# Recorded datasets and activity logs
+data/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
